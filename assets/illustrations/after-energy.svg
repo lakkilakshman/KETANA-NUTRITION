@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="More steady energy illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e9fbf3"/>
+      <stop offset="1" stop-color="#e7f1ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#0a8f5a"/>
+      <stop offset="1" stop-color="#0f7fbe"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" rx="40" fill="url(#bg)"/>
+  <circle cx="260" cy="440" r="180" fill="#0a8f5a" opacity=".10"/>
+  <circle cx="960" cy="160" r="140" fill="#0f7fbe" opacity=".12"/>
+
+  <g>
+    <circle cx="720" cy="310" r="160" fill="#ffffff" stroke="#d5e5de" stroke-width="6"/>
+    <circle cx="720" cy="310" r="110" fill="#f2f7f5" stroke="#d5e5de" stroke-width="6"/>
+    <path d="M720 202l-34 86h58l-28 120 96-126h-56l34-80z" fill="url(#accent)"/>
+    <path d="M560 430h320" stroke="#0b2430" stroke-width="12" stroke-linecap="round" opacity=".15"/>
+    <path d="M590 430c16-60 48-92 96-96 64-6 112 38 134 122" fill="none" stroke="#0b2430" stroke-width="12" stroke-linecap="round" opacity=".18"/>
+  </g>
+
+  <text x="70" y="115" font-family="Outfit, Segoe UI, sans-serif" font-size="54" font-weight="800" fill="#08393f">Steady Energy</text>
+  <text x="70" y="168" font-family="Outfit, Segoe UI, sans-serif" font-size="28" font-weight="500" fill="#4b665b">Feel active throughout the day</text>
+</svg>

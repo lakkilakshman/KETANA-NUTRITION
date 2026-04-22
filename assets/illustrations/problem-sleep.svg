@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Insufficient sleep illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e7f1ff"/>
+      <stop offset="1" stop-color="#f2f7f5"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#0f7fbe"/>
+      <stop offset="1" stop-color="#0a8f5a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" rx="40" fill="url(#bg)"/>
+  <circle cx="260" cy="160" r="140" fill="#0f7fbe" opacity=".12"/>
+  <circle cx="980" cy="420" r="180" fill="#0a8f5a" opacity=".10"/>
+
+  <g>
+    <rect x="250" y="320" width="700" height="160" rx="30" fill="#ffffff" stroke="#d5e5de" stroke-width="6"/>
+    <rect x="270" y="340" width="240" height="120" rx="22" fill="#f2f7f5" stroke="#d5e5de" stroke-width="6"/>
+    <path d="M820 210c-46 10-76 48-66 92 10 44 56 70 100 60-32 26-78 28-114 2-46-34-56-98-22-144 24-32 64-48 102-46z"
+      fill="url(#accent)" opacity=".95"/>
+    <circle cx="910" cy="190" r="10" fill="#0b2430" opacity=".18"/>
+    <circle cx="950" cy="230" r="6" fill="#0b2430" opacity=".14"/>
+    <circle cx="870" cy="160" r="7" fill="#0b2430" opacity=".14"/>
+  </g>
+
+  <text x="70" y="115" font-family="Outfit, Segoe UI, sans-serif" font-size="54" font-weight="800" fill="#08393f">Insufficient Sleep</text>
+  <text x="70" y="168" font-family="Outfit, Segoe UI, sans-serif" font-size="28" font-weight="500" fill="#4b665b">Rest impacts energy, appetite, and focus</text>
+</svg>

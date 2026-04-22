@@ -1,0 +1,3624 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ketana Nutrition Wellness Center | Health & Opportunity</title>
+  <meta name="description"
+    content="A single-page website showcasing products, benefits, business plan, rewards, and complete details." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f2f7f5;
+      --surface: #ffffff;
+      --surface-2: #f8fbfa;
+      --text: #0f1f18;
+      --muted: #4b665b;
+      --line: #d5e5de;
+      --brand: #0a8f5a;
+      --brand2: #0f7fbe;
+      --deep: #08393f;
+      --shadow: 0 10px 28px rgba(13, 40, 32, 0.09);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: "Outfit", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 5% 0%, #dff4e8 0%, transparent 34%),
+        radial-gradient(circle at 95% 10%, #dcecf8 0%, transparent 38%),
+        var(--bg);
+    }
+
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 8px;
+      z-index: 40;
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.84);
+      border: 1px solid rgba(213, 229, 222, 0.95);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+      font-family: "Bebas Neue", sans-serif;
+      letter-spacing: 0.5px;
+    }
+
+    .brand-ketana {
+      color: #f6821f;
+      font-size: 1.1rem;
+      margin-bottom: -4px;
+    }
+
+    .brand-nutrition {
+      color: #00a651;
+      font-size: 2.2rem;
+      line-height: 0.9;
+    }
+
+    .brand-wellness {
+      color: #2e3192;
+      font-size: 1.15rem;
+      letter-spacing: 2.2px;
+      margin-top: -2px;
+      font-weight: 700;
+    }
+
+.brand small { display: none; } /* Replaced by tiered logo text */
+
+    .menu {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: var(--deep);
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 999px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 650;
+    }
+
+    .hero {
+      border-radius: var(--radius);
+      background: linear-gradient(130deg, rgba(10, 143, 90, 0.95), rgba(15, 127, 190, 0.9));
+      color: #fff;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      position: relative;
+      margin-bottom: 16px;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(6, 36, 44, 0.35), transparent);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      padding: 80px 48px;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-content {
+      max-width: 680px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin: 0 0 16px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: #dff8ea;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 999px;
+      padding: 8px 16px;
+      background: rgba(255, 255, 255, 0.10);
+    }
+
+    .hero h1 {
+      margin: 12px 0 0;
+      font-family: "Bebas Neue", sans-serif;
+      font-size: clamp(2.4rem, 7vw, 4.5rem);
+      letter-spacing: 1.8px;
+      line-height: 0.95;
+    }
+
+    .hero p {
+      margin: 16px 0 0;
+      max-width: 62ch;
+      color: rgba(255, 255, 255, 0.93);
+    }
+
+    .hero-lead {
+      margin-top: 16px;
+      font-size: clamp(1.1rem, 2.4vw, 1.25rem);
+      line-height: 1.6;
+      font-weight: 500;
+    }
+
+    .hero-points {
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .hero-points li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1rem;
+      color: #e9fcf5;
+    }
+
+    .hero-points li::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #9dfbd0;
+      box-shadow: 0 0 0 4px rgba(157, 251, 208, 0.2);
+      flex: 0 0 auto;
+    }
+
+    .cta-row {
+      margin-top: 32px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      cursor: pointer;
+      border-radius: 12px;
+      padding: 11px 15px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #fff;
+      background: rgba(255, 255, 255, 0.14);
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn.primary {
+      background: #041a17;
+      border-color: rgba(255, 255, 255, 0.35);
+      box-shadow: 0 10px 22px rgba(3, 17, 15, 0.34);
+    }
+
+    .btn.primary:hover {
+      background: #012621;
+    }
+
+    .btn.soft {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .hero-proof {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .hero-proof span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 0.82rem;
+      color: #ebfaf4;
+      background: rgba(255, 255, 255, 0.1);
+      font-weight: 600;
+    }
+
+    .hero-visual {
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: linear-gradient(140deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.06));
+      padding: 10px;
+      display: grid;
+      gap: 10px;
+      grid-template-columns: 1fr;
+    }
+
+    .hero-main-card {
+      position: relative;
+      margin: 0;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      min-height: 200px;
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .hero-main-card img {
+      width: 100%;
+      height: 100%;
+      min-height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-main-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      background: linear-gradient(0deg, rgba(5, 24, 20, 0.86), rgba(5, 24, 20, 0));
+      padding: 14px 12px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .hero-main-overlay p {
+      margin: 0;
+      color: #edfff7;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .hero-mini-cta {
+      text-decoration: none;
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 800;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      background: rgba(255, 255, 255, 0.20);
+      padding: 7px 10px;
+    }
+
+    .hero-cta-grid {
+      display: grid;
+      gap: 10px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-cta-card {
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 10px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .hero-cta-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-cta-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+      flex: 0 0 auto;
+    }
+
+    .hero-cta-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .hero-cta-card strong {
+      color: #fff;
+      font-size: 0.9rem;
+      line-height: 1.3;
+    }
+
+    .hero-cta-card p {
+      margin: 0;
+      color: #e9fbf4;
+      font-size: 0.82rem;
+      line-height: 1.35;
+    }
+
+    .hero-cta-link {
+      text-decoration: none;
+      color: #083a31;
+      background: #d9fff1;
+      border: 1px solid #bdf5e0;
+      border-radius: 999px;
+      padding: 6px 10px;
+      width: fit-content;
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 40px 32px;
+      margin-bottom: 16px;
+    }
+
+    .section h2 {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+      color: var(--deep);
+      letter-spacing: 0.2px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .tile {
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .tile strong {
+      display: block;
+      color: var(--deep);
+    }
+
+    .tile p {
+      margin: 6px 0 0;
+      color: #1e352d;
+      line-height: 1.55;
+    }
+
+    .tile .tile-media {
+      width: 100%;
+      height: 92px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+
+    .tile .tile-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transform: scale(1.02);
+    }
+
+    .two {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fff;
+      padding: 12px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      color: var(--deep);
+      font-size: 1rem;
+    }
+
+    .card ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .card li {
+      line-height: 1.6;
+      color: #1e352d;
+    }
+
+    .product-grid {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .product-card {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fff;
+      overflow: hidden;
+      box-shadow: 0 10px 24px rgba(13, 40, 32, 0.06);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      display: block;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      cursor: zoom-in;
+    }
+
+    .product-card .product-body {
+      padding: 12px;
+    }
+
+    .product-card .product-title {
+      margin: 0;
+      font-weight: 850;
+      color: var(--deep);
+    }
+
+    .product-card .product-desc {
+      margin: 6px 0 0;
+      color: #1e352d;
+      line-height: 1.55;
+    }
+
+    .product-card .product-link {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      font-weight: 750;
+      font-size: 0.9rem;
+      color: #0b5e58;
+      border: 1px solid #cfe3da;
+      background: #f1fbf6;
+      padding: 7px 10px;
+      border-radius: 999px;
+    }
+
+    .product-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      background: rgba(7, 21, 18, 0.62);
+      backdrop-filter: blur(4px);
+    }
+
+    .product-modal.open {
+      display: flex;
+    }
+
+    .product-modal-card {
+      width: min(980px, 100%);
+      max-height: calc(100vh - 36px);
+      overflow: auto;
+      background: #fff;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 24px 44px rgba(8, 30, 25, 0.24);
+    }
+
+    .product-modal-head {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+      background: #f5fbf8;
+    }
+
+    .product-modal-title {
+      margin: 0;
+      color: var(--deep);
+      font-size: 1.05rem;
+      font-weight: 850;
+    }
+
+    .product-modal-close {
+      width: auto;
+      border: 1px solid #cde0d8;
+      background: #fff;
+      color: #20493e;
+      border-radius: 999px;
+      padding: 7px 10px;
+      font-size: 0.86rem;
+      font-weight: 750;
+      cursor: pointer;
+    }
+
+    .product-modal-body {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 14px;
+      padding: 14px;
+    }
+
+    .product-modal-media img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      display: block;
+    }
+
+    .product-modal-points {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .product-modal-points li {
+      color: #1e352d;
+      line-height: 1.5;
+      margin-bottom: 6px;
+    }
+
+    .trust-grid {
+      display: grid;
+      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+
+    .trust-card {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .trust-card img {
+      width: 100%;
+      display: block;
+      height: 320px;
+      object-fit: cover;
+    }
+
+    .trust-meta {
+      padding: 10px 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--line);
+      background: #fbfdfc;
+    }
+
+    .table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+    }
+
+    .table th,
+    .table td {
+      border-bottom: 1px solid var(--line);
+      padding: 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .table th {
+      background: #edf8f3;
+      color: var(--deep);
+      font-weight: 800;
+    }
+
+    .lead {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: 1fr 1fr;
+      align-items: start;
+    }
+
+    .box {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      background: #fff;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--deep);
+      font-weight: 650;
+      font-size: 0.9rem;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid #c5d8d0;
+      border-radius: 12px;
+      padding: 9px 10px;
+      font: inherit;
+      margin-bottom: 10px;
+      background: #fff;
+    }
+
+    button {
+      border: 0;
+      border-radius: 14px;
+      background: linear-gradient(120deg, var(--brand), var(--brand2));
+      color: #fff;
+      font-weight: 850;
+      width: 100%;
+      padding: 11px 12px;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+
+    .note {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin: 8px 0 0;
+    }
+
+    .details {
+      display: grid;
+      gap: 10px;
+    }
+
+    .detail {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fff;
+      overflow: hidden;
+    }
+
+    .detail summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 10px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--deep);
+      background: #f4fbf7;
+      border-bottom: 1px solid var(--line);
+      font-weight: 850;
+    }
+
+    .detail summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .detail summary a {
+      text-decoration: none;
+      font-size: 0.82rem;
+      color: #417969;
+      border: 1px solid #cae2d8;
+      border-radius: 999px;
+      padding: 2px 8px;
+      background: #fff;
+    }
+
+    .detail-body {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    .detail-text {
+      max-height: 340px;
+      overflow: auto;
+      padding-right: 6px;
+    }
+
+    .detail-text ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .detail-img img {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      display: block;
+      background: #fff;
+    }
+
+    .wa-float {
+      position: fixed;
+      right: max(14px, env(safe-area-inset-right));
+      bottom: max(14px, env(safe-area-inset-bottom));
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      border: 0;
+      box-shadow: 0 16px 30px rgba(10, 143, 90, 0.34);
+      display: grid;
+      place-items: center;
+      background: #1fae5b;
+      color: #fff;
+      text-decoration: none;
+      z-index: 80;
+      animation: waPulse 2.2s ease-in-out infinite;
+    }
+
+    .wa-float:hover {
+      transform: translateY(-2px) scale(1.02);
+    }
+
+    .wa-float svg {
+      width: 30px;
+      height: 30px;
+    }
+
+    @keyframes waPulse {
+
+      0%,
+      100% {
+        box-shadow: 0 16px 30px rgba(10, 143, 90, 0.34);
+      }
+
+      50% {
+        box-shadow: 0 18px 36px rgba(10, 143, 90, 0.50);
+      }
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      padding: 14px 4px 8px;
+    }
+
+    @media (max-width: 980px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        padding: 64px 24px;
+        text-align: center;
+      }
+
+      .hero-content {
+        margin: 0 auto;
+      }
+
+      .hero-eyebrow {
+        justify-content: center;
+      }
+
+      .hero-points {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        width: fit-content;
+        margin: 24px auto 0;
+        text-align: left;
+      }
+
+      .hero-points li {
+        justify-content: flex-start;
+      }
+
+      .cta-row {
+        justify-content: center;
+      }
+
+      .hero-proof {
+        justify-content: center;
+      }
+
+      .hero-cta-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .two,
+      .lead,
+      .detail-body {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar {
+        padding: 8px 12px;
+      }
+
+      .section {
+        padding: 32px 20px;
+      }
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none !important;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 8px;
+      cursor: pointer;
+      color: var(--deep);
+      width: auto !important;
+    }
+
+    .menu-toggle svg {
+      width: 24px;
+      height: 24px;
+      display: block;
+    }
+
+    @media (max-width: 767px) {
+      .menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: 0 0 14px 14px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        z-index: 50;
+        margin-top: 4px;
+        justify-content: flex-start;
+        gap: 8px;
+      }
+
+      .menu.is-active {
+        display: flex !important;
+      }
+
+      .menu a {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+        border-radius: 100px;
+      }
+
+      .menu-toggle {
+        display: block !important;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .table-wrap {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        margin-top: 12px;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+      }
+
+      .table {
+        border: none;
+        min-width: 600px;
+      }
+
+      .product-modal-body {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-row .btn {
+        flex: 1 1 100%;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: clamp(2rem, 10vw, 3rem);
+      }
+
+      .section {
+        padding: 16px;
+      }
+    }
+
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 981px) and (max-width: 1299px) {
+      .wrap {
+        max-width: 1080px;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1300px) {
+      .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .wa-float {
+        animation: none;
+      }
+
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-ketana">KETANA</span>
+        <span class="brand-nutrition">NUTRITION</span>
+        <span class="brand-wellness">WELLNESS CENTER</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="menu">
+        <a href="#home">Home</a>
+        <a href="#trust">Trust</a>
+        <a href="#problems">Common Problems</a>
+        <a href="#results">After Using</a>
+        <a href="#products">Products</a>
+        <a href="#plan">Plan</a>
+        <a href="#rewards">Rewards</a>
+
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Wellness + Income Opportunity</p>
+          <h1>TURN YOUR DREAMS INTO REALITY</h1>
+          <p class="hero-lead">
+            Start your wellness journey and build a powerful income stream with a proven product range and simple growth
+            system.
+          </p>
+          <ul class="hero-points">
+            <li>Daily-use products people need all year</li>
+            <li>Simple onboarding for customers and partners</li>
+            <li>Clear rewards, milestones, and leadership path</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn primary" href="#lead">Get Free Consultation on WhatsApp</a>
+            <a class="btn soft" href="#products">See Products & Benefits</a>
+          </div>
+          <div class="hero-proof" aria-label="Trust highlights">
+            <span>Fast Response</span>
+            <span>Personal Guidance</span>
+            <span>Step-by-Step Support</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Hero conversion panel">
+          <figure class="hero-main-card">
+            <img loading="eager" src="assets/pages/page-013.png" alt="Nutrition product range" />
+            <figcaption class="hero-main-overlay">
+              <p>Daily products + simple action plan + long-term growth</p>
+              <a class="hero-mini-cta" href="#products">View Product Range</a>
+            </figcaption>
+          </figure>
+          <div class="hero-cta-grid">
+            <article class="hero-cta-card">
+              <div class="hero-cta-top">
+                <span class="hero-cta-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M12 2l8 4v6c0 5-3.4 9.7-8 11-4.6-1.3-8-6-8-11V6l8-4z" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                </span>
+                <strong>Trusted Product Quality</strong>
+              </div>
+              <p>Backed by certifications and wellness-focused formulations.</p>
+              <a class="hero-cta-link" href="#trust">See Trust Proof</a>
+            </article>
+            <article class="hero-cta-card">
+              <div class="hero-cta-top">
+                <span class="hero-cta-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M3 3h18v14H3z" />
+                    <path d="M8 21h8" />
+                    <path d="M12 17v4" />
+                  </svg>
+                </span>
+                <strong>Get Your Starter Plan</strong>
+              </div>
+              <p>Receive product guidance and earning roadmap in one message.</p>
+              <a class="hero-cta-link" href="#lead">Claim Free Plan</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="trust">
+      <h2>Licenses &amp; Certifications</h2>
+      <p style="margin:0;color:var(--muted)">Trust documents and certifications, shown for quick verification.</p>
+      <div class="trust-grid" style="margin-top:10px;">
+        <article class="trust-card">
+          <img loading="lazy" src="assets/pages/page-006.png" alt="Trust document 06">
+          <div class="trust-meta">Certifications and compliance</div>
+        </article>
+        <article class="trust-card">
+          <img loading="lazy" src="assets/pages/page-007.png" alt="Trust document 07">
+          <div class="trust-meta">Membership / recognition</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="problems">
+      <h2>Common Problems People Face Today</h2>
+      <div class="grid">
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/problem-aches.png"
+              alt="Aches and body pains"></div>
+          <div>
+            <strong>Aches and body pains</strong>
+            <p>Often linked to sedentary routine and recovery gaps.</p>
+          </div>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/problem-fatigue.png"
+              alt="Fatigue and low energy"></div>
+          <div>
+            <strong>Fatigue and low energy</strong>
+            <p>Common when sleep, hydration, or nutrition is inconsistent.</p>
+          </div>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/problem-digestion.png"
+              alt="Stomach and digestion issues"></div>
+          <div>
+            <strong>Stomach and digestion issues</strong>
+            <p>Can be influenced by food choices and daily fibre intake.</p>
+          </div>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/problem-sleep.png"
+              alt="Insufficient sleep"></div>
+          <div>
+            <strong>Insufficient sleep</strong>
+            <p>Quality sleep impacts energy, appetite, and performance.</p>
+          </div>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/problem-memory.png"
+              alt="Memory and focus challenges"></div>
+          <div>
+            <strong>Memory and focus challenges</strong>
+            <p>Mental clarity is affected by lifestyle and nutrition balance.</p>
+          </div>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/problem-obesity.png"
+              alt="Rising obesity risk"></div>
+          <div>
+            <strong>Rising obesity risk</strong>
+            <p>Small daily habits can compound into bigger outcomes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="results">
+      <h2>What Happens After Using Our Products</h2>
+      <div class="grid">
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/after-energy.png"
+              alt="More steady energy through the day"></div>
+          <div>
+            <strong>More steady energy through the day</strong>
+            <p>When used regularly with a balanced routine.</p>
+          </div>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/after-nutrition.png"
+              alt="Better daily nutrition coverage"></div>
+          <div>
+            <strong>Better daily nutrition coverage</strong>
+            <p>Helps support daily gaps with consistent usage.</p>
+          </div>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/after-weight.png"
+              alt="Support for weight management goals"></div>
+          <div>
+            <strong>Support for weight management goals</strong>
+            <p>Works best with movement, hydration, and consistency.</p>
+          </div>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/after-hydration.png"
+              alt="Improved hydration and recovery"></div>
+          <div>
+            <strong>Improved hydration and recovery</strong>
+            <p>Daily hydration habits can improve how you feel.</p>
+          </div>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/after-targeted.png"
+              alt="Targeted support"></div>
+          <div>
+            <strong>Targeted support: bone, joint, heart, liver wellness</strong>
+            <p>Choose the right support products for your needs.</p>
+          </div>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/illustrations/after-routine.png"
+              alt="Stronger routine consistency"></div>
+          <div>
+            <strong>Stronger routine consistency with a simple plan</strong>
+            <p>A simple routine is easier to follow long-term.</p>
+          </div>
+        </div>
+      </div>
+      <p class="note">This is general wellness information. For medical conditions, consult a doctor.</p>
+    </section>
+
+    <section class="section" id="products">
+      <h2>Products At A Glance</h2>
+      <div class="product-grid">
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-013.png" alt="Nutrition Shake Mix">
+          <div class="product-body">
+            <p class="product-title">Nutrition Shake Mix</p>
+            <p class="product-desc">Breakfast-style nutrition with vitamins, minerals, protein and fibre positioning.
+            </p>
+            <a class="product-link" href="#slide-13">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-015.png" alt="Protein Powder">
+          <div class="product-body">
+            <p class="product-title">Protein Powder</p>
+            <p class="product-desc">Protein support and hunger-control positioning shown in the slides.</p>
+            <a class="product-link" href="#slide-15">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-016.png" alt="Milk Powder">
+          <div class="product-body">
+            <p class="product-title">Milk Powder</p>
+            <p class="product-desc">Daily nutrition reinforcement with protein, vitamin D, and calcium messaging.</p>
+            <a class="product-link" href="#slide-16">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-017.png" alt="Multivitamin and Minerals">
+          <div class="product-body">
+            <p class="product-title">Multivitamin &amp; Mineral</p>
+            <p class="product-desc">Everyday nutrition support to help fill common gaps.</p>
+            <a class="product-link" href="#slide-17">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-018.png" alt="Refreshing Drink Mix">
+          <div class="product-body">
+            <p class="product-title">Refreshing Drink Mix</p>
+            <p class="product-desc">Mental alertness and instant refreshment positioning.</p>
+            <a class="product-link" href="#slide-18">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-020.png" alt="Calcium Pro+">
+          <div class="product-body">
+            <p class="product-title">Calcium Pro+</p>
+            <p class="product-desc">Bone density and calcium support category.</p>
+            <a class="product-link" href="#slide-20">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-021.png" alt="Women Support+">
+          <div class="product-body">
+            <p class="product-title">Women Support+</p>
+            <p class="product-desc">Women wellness support category.</p>
+            <a class="product-link" href="#slide-21">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-022.png" alt="Male Support+">
+          <div class="product-body">
+            <p class="product-title">Male Support+</p>
+            <p class="product-desc">Men wellness support category.</p>
+            <a class="product-link" href="#slide-22">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-023.png" alt="Omega-3 Fish Oil">
+          <div class="product-body">
+            <p class="product-title">Omega-3 Fish Oil</p>
+            <p class="product-desc">Heart-health support category.</p>
+            <a class="product-link" href="#slide-23">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-024.png" alt="Joint Support">
+          <div class="product-body">
+            <p class="product-title">Joint Support</p>
+            <p class="product-desc">Joint-health support category.</p>
+            <a class="product-link" href="#slide-24">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-025.png" alt="Liver Health">
+          <div class="product-body">
+            <p class="product-title">Liver Health</p>
+            <p class="product-desc">Liver support category.</p>
+            <a class="product-link" href="#slide-25">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-026.png" alt="Children Nutrition Drink Mix">
+          <div class="product-body">
+            <p class="product-title">Children Nutrition</p>
+            <p class="product-desc">Kids growth and nutrition support category.</p>
+            <a class="product-link" href="#slide-26">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-027.png" alt="Hydrate Drink Mix">
+          <div class="product-body">
+            <p class="product-title">Hydrate Drink Mix</p>
+            <p class="product-desc">Hydration support category.</p>
+            <a class="product-link" href="#slide-27">View details</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <img loading="lazy" src="assets/pages/page-028.png" alt="Skin Booster">
+          <div class="product-body">
+            <p class="product-title">Skin Booster</p>
+            <p class="product-desc">Beauty and skin support category.</p>
+            <a class="product-link" href="#slide-28">View details</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="plan">
+      <h2>Plan Highlights</h2>
+      <div class="two">
+        <article class="card">
+          <h3>How People Start</h3>
+          <ul>
+            <li>Pick products that match your goal.</li>
+            <li>Use consistently and track your results.</li>
+            <li>Share results and help others choose correctly.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>How Growth Happens</h3>
+          <ul>
+            <li>Personal volume + group volume milestones.</li>
+            <li>Discount upgrades and royalty-based progression.</li>
+            <li>Leadership tracks with rewards.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="table-wrap">
+        <table class="table" aria-label="Qualification Overview" style="margin-top:12px;">
+          <thead>
+            <tr>
+              <th>Level / Rank</th>
+              <th>Indicative Qualification</th>
+              <th>Key Benefit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Brand Partner</td>
+              <td>1 to 99 personal volume points</td>
+              <td>Discount tier mentioned</td>
+            </tr>
+            <tr>
+              <td>Global Success Builder</td>
+              <td>100 to 301 personal volume points</td>
+              <td>Discount tier mentioned</td>
+            </tr>
+            <tr>
+              <td>Global Supervisor</td>
+              <td>301+ personal volume points</td>
+              <td>Higher discount + royalty mentions</td>
+            </tr>
+            <tr>
+              <td>Team Tracks</td>
+              <td>Group-volume milestones across consecutive months</td>
+              <td>Promotion and royalty progression</td>
+            </tr>
+            <tr>
+              <td>Leadership</td>
+              <td>Executive / Millionaire / President milestones</td>
+              <td>Higher benefits + reward eligibility</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="rewards">
+      <h2>Lifestyle Rewards</h2>
+      <div class="grid">
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/rewards/travel.png" alt="Travel Fund Reward"></div>
+          <strong>Travel Fund</strong>
+          <p>Worth Rs. 1,20,000</p>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/rewards/vacation.png"
+              alt="International Vacation Reward"></div><strong>International Vacation</strong>
+          <p>Europe &amp; Maldives (with family)</p>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/rewards/cash.png" alt="Cash Promotion Reward"></div>
+          <strong>Cash Promotion</strong>
+          <p>Worth Rs. 5,00,000</p>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/rewards/car.png" alt="Car Reward Luxury"></div>
+          <strong>Car Reward</strong>
+          <p>BMW / Mercedes / Jaguar</p>
+        </div>
+        <div class="tile">
+          <div class="tile-media"><img loading="lazy" src="assets/rewards/house.png" alt="House Fund Reward"></div>
+          <strong>House Fund</strong>
+          <p>80 Lakhs to 1 Crore</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="lead">
+      <h2>Contact us</h2>
+      <div class="lead">
+        <div class="box">
+          <form id="leadForm">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your full name" required>
+
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="Enter your mobile number" required>
+
+            <label for="city">City</label>
+            <input id="city" name="city" type="text" placeholder="Your city" required>
+
+            <label for="interest">Interested In</label>
+            <select id="interest" name="interest" required>
+              <option value="">Select one</option>
+              <option>Product Purchase</option>
+              <option>Business Opportunity</option>
+              <option>Both Product + Business</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Share your requirement"></textarea>
+
+            <button type="submit">Submit & Open WhatsApp</button>
+          </form>
+          <p class="note">The form opens WhatsApp with your details prefilled.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="details" hidden aria-hidden="true">
+      <h2>All Details (Slide-by-Slide)</h2>
+      <p style="margin:0;color:var(--muted)">Every slide image plus the extracted text details in one place.</p>
+      <div class="details" style="margin-top:10px;">
+
+        <details class="detail" id="slide-1">
+          <summary>
+            <span>Slide 01 Details</span>
+            <a href="#slide-1" aria-label="Link to slide 1">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>WELCOME TO THE WORLD OF AMAZING AND LIFETIME</li>
+                <li>BUSINESS OPPORTUNITY FOR ALL</li>
+                <li>Ketana</li>
+                <li>Twrn yowr Dreams in to Reality</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-001.png" alt="Slide 01" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-2">
+          <summary>
+            <span>Slide 02 Details</span>
+            <a href="#slide-2" aria-label="Link to slide 2">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>PICKUP COUNTER</li>
+                <li>Make a</li>
+                <li>COUNTER3</li>
+                <li>tyle</li>
+                <li>KNWCKetana</li>
+                <li>TRICARE</li>
+                <li>RRCKetana</li>
+                <li>Ketana</li>
+                <li>Thu getDueiluRoelly</li>
+                <li>Ketana Nutrition Wellness CenterCorporateoffice in Begumpet,Hyderabad,Telangana,India</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-002.png" alt="Slide 02" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-3">
+          <summary>
+            <span>Slide 03 Details</span>
+            <a href="#slide-3" aria-label="Link to slide 3">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana yaticare !</li>
+                <li>Fhunder&#x27;s</li>
+                <li>G.nit ha e G.Peeti</li>
+                <li>tueruthing</li>
+                <li>Starts With a Dreau !</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-003.png" alt="Slide 03" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-4">
+          <summary>
+            <span>Slide 04 Details</span>
+            <a href="#slide-4" aria-label="Link to slide 4">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>MVCKetana</li>
+                <li>CPP</li>
+                <li>HOOSINGTHERIGHTCOMPANYTOWORKFORYOURSUCCESS?</li>
+                <li>roducts</li>
+                <li>ay plan</li>
+                <li>anagement</li>
+                <li>upport System</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-004.png" alt="Slide 04" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-5">
+          <summary>
+            <span>Slide 05 Details</span>
+            <a href="#slide-5" aria-label="Link to slide 5">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>(( Our vision</li>
+                <li>istoDevelopPositive impact</li>
+                <li>around the world By providing</li>
+                <li>healthy nutrition with amazing lifestyle,</li>
+                <li>A platform where Anyone and Everyone</li>
+                <li>can achieve their dreams</li>
+                <li>without any condition &amp;</li>
+                <li>time limit</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-005.png" alt="Slide 05" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-6">
+          <summary>
+            <span>Slide 06 Details</span>
+            <a href="#slide-6" aria-label="Link to slide 6">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>famar</li>
+                <li>GOVT. OFINDIA</li>
+                <li>ssa</li>
+                <li>CERTIFICATE OF RECOGNITION</li>
+                <li>Eertificate of Kegistratian</li>
+                <li>Eertificateof Rrgistratian</li>
+                <li>Certificateof Eompliance</li>
+                <li>Ketana Nutrition Wellness Center PVT, LTD,</li>
+                <li>Ketana Nutrition Wellness Center PVT. LTD.</li>
+                <li>GMP</li>
+                <li>(Food &amp; Safety M</li>
+                <li>nt System)</li>
+                <li>I50 9001:2015</li>
+                <li>ISO 22000:2018</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-006.png" alt="Slide 06" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-7">
+          <summary>
+            <span>Slide 07 Details</span>
+            <a href="#slide-7" aria-label="Link to slide 7">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Federation of Indian Chambers of Commerce &amp; Industry</li>
+                <li>Federation of</li>
+                <li>Indian Chambers</li>
+                <li>FICCI</li>
+                <li>of Commerce and Industry</li>
+                <li>+91 11 23320714/ 23721504</li>
+                <li>CIN: U9999DL1956NPL002635</li>
+                <li>February 18, 2025</li>
+                <li>50 9001:2015 Certified</li>
+                <li>TOWHOMSOEVERITMAYCONCERN</li>
+                <li>This is to certify that M/s Ketana Nutrition Wellness Center Private Limited</li>
+                <li>FICCI</li>
+                <li>having its office at 12-1-331/111, Flat No. 304, Emperial</li>
+                <li>Apartments, Dattatreya Colony,Asif Nagar, Hyderabad</li>
+                <li>500026 Telangana, India is an esteemed Start-Up member of</li>
+                <li>FICCI. As per our records, their membership no. is SM-381</li>
+                <li>and is valid upto 31s March, 2026.</li>
+                <li>(Vivek Pandit)</li>
+                <li>Assistant Secretary General</li>
+                <li>Industry&#x27;s Voice for Policy Change</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-007.png" alt="Slide 07" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-8">
+          <summary>
+            <span>Slide 08 Details</span>
+            <a href="#slide-8" aria-label="Link to slide 8">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>TKetana</li>
+                <li>Tus gutDuasleteRlily</li>
+                <li>WHATIS FOOD &amp; NUTRITION?</li>
+                <li>*Nutrition is what our body needs on daily basis to stay healthy</li>
+                <li>Food Depleted of Nutrition</li>
+                <li>Due to improper methods of :-</li>
+                <li>Cooking</li>
+                <li>Storing</li>
+                <li>Growing</li>
+                <li>designedby@freepik</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-008.png" alt="Slide 08" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-9">
+          <summary>
+            <span>Slide 09 Details</span>
+            <a href="#slide-9" aria-label="Link to slide 9">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Tatx grat Dhaas is te Raelily</li>
+                <li>WHO&#x27;s Research</li>
+                <li>On todays date there are three people in our society</li>
+                <li>Healthy</li>
+                <li>Sub-healthy</li>
+                <li>Sick</li>
+                <li>The problems we face</li>
+                <li>Aches ofdifferentkinds</li>
+                <li>Fatigue</li>
+                <li>Problematic Stomach</li>
+                <li>Insufficient sleep</li>
+                <li>Loss of Memory</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-009.png" alt="Slide 09" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-10">
+          <summary>
+            <span>Slide 10 Details</span>
+            <a href="#slide-10" aria-label="Link to slide 10">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Tat D istRaliy</li>
+                <li>Global Obesity:</li>
+                <li>A ticking</li>
+                <li>time</li>
+                <li>bomb</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-010.png" alt="Slide 10" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-11">
+          <summary>
+            <span>Slide 11 Details</span>
+            <a href="#slide-11" aria-label="Link to slide 11">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Happy to help to keep your farily</li>
+                <li>Ketana</li>
+                <li>TeuagutDuasiaRralily</li>
+                <li>HEALTHY</li>
+                <li>OurProducts</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-011.png" alt="Slide 11" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-12">
+          <summary>
+            <span>Slide 12 Details</span>
+            <a href="#slide-12" aria-label="Link to slide 12">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>PREMIUM</li>
+                <li>QUALITYPRODUCTS</li>
+                <li>MMAKICEN</li>
+                <li>MNE MAYLERN</li>
+                <li>DNK MAYLEE</li>
+                <li>KNWC MARICARE</li>
+                <li>Ketana</li>
+                <li>ayleen</li>
+                <li>Mayeen&quot;</li>
+                <li>ayleen</li>
+                <li>Ketana</li>
+                <li>Ketana</li>
+                <li>caylen</li>
+                <li>Shakemix</li>
+                <li>SNEWAYLE</li>
+                <li>PREMIUM NUTRITION</li>
+                <li>PREMIUM NUTRITION</li>
+                <li>PREMIUM NUTRITION</li>
+                <li>PREMIUM NUTRITION</li>
+                <li>PREMIUM NUTRITION</li>
+                <li>PREMIUMNUTRITION</li>
+                <li>PREMIUM</li>
+                <li>MLKPOWDER</li>
+                <li>choylen</li>
+                <li>CHLDREN</li>
+                <li>SKIN BOOSTE</li>
+                <li>ENERGYUP</li>
+                <li>ENERGYUP</li>
+                <li>ENERGYUP</li>
+                <li>ENERGYUP</li>
+                <li>ENERGYUP</li>
+                <li>ENERGYUP</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-012.png" alt="Slide 12" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-13">
+          <summary>
+            <span>Slide 13 Details</span>
+            <a href="#slide-13" aria-label="Link to slide 13">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>PREMIUM</li>
+                <li>NUTRITION SHAKE MIX</li>
+                <li>Per Serving Contains:</li>
+                <li>Key Benefits:</li>
+                <li>NO Add Sugar</li>
+                <li>Healthy Nutritional Breakfast.</li>
+                <li>21 Vitamins &amp;Minerals</li>
+                <li>Weight Management.</li>
+                <li>Weight Loss.</li>
+                <li>9.5g Protein</li>
+                <li>Weight Gain.</li>
+                <li>4g Dietary Fibre</li>
+                <li>106 Calories</li>
+                <li>In6Flavours</li>
+                <li>Ketana</li>
+                <li>NNE</li>
+                <li>CNUTRICARE</li>
+                <li>NUTRICAR</li>
+                <li>KNWCMAYIEA</li>
+                <li>CMAT</li>
+                <li>Ketana&quot;</li>
+                <li>Ketana</li>
+                <li>Ketana</li>
+                <li>Mayleern</li>
+                <li>Mayleer</li>
+                <li>cMay</li>
+                <li>PREMIUMNUTRITION</li>
+                <li>PREMIUMNUTRIT</li>
+                <li>PREMIUM NUTRIT</li>
+                <li>PREMIUMNUTRIT</li>
+                <li>PREMIUM NUTRI</li>
+                <li>PREMIUMN</li>
+                <li>Shape Wye</li>
+                <li>fssai</li>
+                <li>Get your daily fix of Favourite Flavour</li>
+                <li>Checkite</li>
+                <li>anila</li>
+                <li>Cange</li>
+                <li>Rasmalai, Kesar Kulfi,</li>
+                <li>500g</li>
+                <li>Mango, Vanilla, Chocolate,Butterscotch</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-013.png" alt="Slide 13" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-14">
+          <summary>
+            <span>Slide 14 Details</span>
+            <a href="#slide-14" aria-label="Link to slide 14">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>KNWCKetana</li>
+                <li>Ketana PREMIUM NUTRITION</li>
+                <li>SHAKE MIX</li>
+                <li>100</li>
+                <li>WEIGHTLOSS</li>
+                <li>SNACK</li>
+                <li>SNACK</li>
+                <li>LUNCH</li>
+                <li>BREAKFAST</li>
+                <li>DINNER</li>
+                <li>EVERY</li>
+                <li>DAY</li>
+                <li>NUTRITION</li>
+                <li>SNACK</li>
+                <li>DINNER</li>
+                <li>BREAKFAST</li>
+                <li>SNACK</li>
+                <li>LUNCH</li>
+                <li>WEIGHT</li>
+                <li>GAIN</li>
+                <li>SNACK</li>
+                <li>DINNER</li>
+                <li>SNACK</li>
+                <li>LUNCH</li>
+                <li>BREAKFAST</li>
+                <li>Recommended Usage Chart as Per Requirement</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-014.png" alt="Slide 14" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-15">
+          <summary>
+            <span>Slide 15 Details</span>
+            <a href="#slide-15" aria-label="Link to slide 15">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>PREMIUM</li>
+                <li>Ketana</li>
+                <li>Protein Powder</li>
+                <li>Key Benefits:</li>
+                <li>Supports Hunger Control</li>
+                <li>KNWCMAYLERN</li>
+                <li>Mayeen</li>
+                <li>MICMAKIEN</li>
+                <li>Building Block of muscles</li>
+                <li>PREMIUMPROTEIN</li>
+                <li>caylen</li>
+                <li>PREMIUMPROTEIN</li>
+                <li>Build &amp; Repair Tissues</li>
+                <li>fssai</li>
+                <li>Boosts Metabolism</li>
+                <li>[400g]</li>
+                <li>[0g]</li>
+                <li>Helps Maintain Weight Loss</li>
+                <li>Get the Best of Premium Protein</li>
+                <li>To build you Muscle boost your Metabolism !</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-015.png" alt="Slide 15" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-16">
+          <summary>
+            <span>Slide 16 Details</span>
+            <a href="#slide-16" aria-label="Link to slide 16">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Shakemix Premium Milk</li>
+                <li>Powder 500g</li>
+                <li>Key Benefits:</li>
+                <li>TKetana</li>
+                <li>Good Source of Protein,Vit D &amp; Calcium</li>
+                <li>Shakemix&quot;</li>
+                <li>Helps in Improving Immine System</li>
+                <li>PREMIUM</li>
+                <li>MILKPOWDER</li>
+                <li>Helps in Improving Digestion</li>
+                <li>ssai</li>
+                <li>Improves muscle strength</li>
+                <li>Longer Shelf Life</li>
+                <li>NUTRACEUTICAL</li>
+                <li>6009</li>
+                <li>NOTFOR MEDICINALUSE</li>
+                <li>A Perfect Companion for</li>
+                <li>Premium Nutrition Shake Mix</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-016.png" alt="Slide 16" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-17">
+          <summary>
+            <span>Slide 17 Details</span>
+            <a href="#slide-17" aria-label="Link to slide 17">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Multivitamin &amp; Mineral</li>
+                <li>Supplement</li>
+                <li>Multivitamin are an Instant way to</li>
+                <li>Key Benefits:</li>
+                <li>Fulfil our everyday demand of Nutrition</li>
+                <li>Ketana&quot;</li>
+                <li>Rich in antioxidants</li>
+                <li>Unique blend of</li>
+                <li>MULTIVITAMIN&amp;MINERAL</li>
+                <li>Anti-ageing</li>
+                <li>29 Essential</li>
+                <li>Increased energy levels</li>
+                <li>fssai</li>
+                <li>Reduces stress and anxiety</li>
+                <li>Vitamins &amp; Minerals</li>
+                <li>NUTRACEUTICAL</li>
+                <li>NOTFOR MEDICINALUSE</li>
+                <li>Maintains muscle strength</li>
+                <li>Recommended Usage:</li>
+                <li>One tablet Two times a day along with your meals.</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-017.png" alt="Slide 17" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-18">
+          <summary>
+            <span>Slide 18 Details</span>
+            <a href="#slide-18" aria-label="Link to slide 18">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana ENERGYUP</li>
+                <li>Refreshing Drink Mix</li>
+                <li>Key Benefits:</li>
+                <li>Increases Natural Fat Burning Ability</li>
+                <li>Provide Mental Alertness</li>
+                <li>Instant Refreshment</li>
+                <li>Reduces Stress</li>
+                <li>Boosts Metabolism</li>
+                <li>Helps Maintain Weight Loss</li>
+                <li>Cayleen</li>
+                <li>ayleen</li>
+                <li>ayleen</li>
+                <li>cKetana</li>
+                <li>Caglen</li>
+                <li>ayleen</li>
+                <li>ENERGYUP</li>
+                <li>ENERGYUP</li>
+                <li>ENERGYUP</li>
+                <li>ENERGYUP</li>
+                <li>ENERGYUP</li>
+                <li>ENERGYUP</li>
+                <li>Get Your Daily Fix from</li>
+                <li>REFRESHING</li>
+                <li>REFRESHING</li>
+                <li>REFRESHING</li>
+                <li>REFRESHING</li>
+                <li>REFRESHING</li>
+                <li>REFRESHING</li>
+                <li>DRINKMIX</li>
+                <li>DRINK MIX</li>
+                <li>DRINK MIX</li>
+                <li>DRINK MIX</li>
+                <li>DRINK MIX</li>
+                <li>DRINK MIX</li>
+                <li>Six exotic flavour of your choice</li>
+                <li>Issai</li>
+                <li>Issal</li>
+                <li>fssal</li>
+                <li>Issal</li>
+                <li>fssal</li>
+                <li>Jssai</li>
+                <li>E50g</li>
+                <li>226</li>
+                <li>220</li>
+                <li>022</li>
+                <li>022</li>
+                <li>220</li>
+                <li>DBIHK HIX</li>
+                <li>DBIMKMIX</li>
+                <li>DBIMKWIX</li>
+                <li>DBIMK HIX</li>
+                <li>DSIMKWIX</li>
+                <li>DISIMKMIX</li>
+                <li>BEEBE2HIM</li>
+                <li>BEEBE2HI</li>
+                <li>BEEBE2HI</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-018.png" alt="Slide 18" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-19">
+          <summary>
+            <span>Slide 19 Details</span>
+            <a href="#slide-19" aria-label="Link to slide 19">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana Garcinia Lean</li>
+                <li>Supplement</li>
+                <li>Key Benefits:</li>
+                <li>Ketana</li>
+                <li>Helps Reduces Cravings</li>
+                <li>Support Weight Management,Suppress appetite,</li>
+                <li>Ketana&quot;</li>
+                <li>Useful weight management tool</li>
+                <li>Blocks the new Fat production in your Body</li>
+                <li>GARCINIA LEAN</li>
+                <li>Suppress Appetite</li>
+                <li>Unique blend of</li>
+                <li>fssai</li>
+                <li>Blocks production of new fats in body</li>
+                <li>Garcinia Cambogia Extract 500 mg</li>
+                <li>NUTRACEUICAL</li>
+                <li>NGFFORMEDICBUALUSE</li>
+                <li>Chromium 50 mcg</li>
+                <li>Black pepper 10 mg</li>
+                <li>Recommended Usage:</li>
+                <li>One TabletTwiceDaily Half an Hour Before Meals</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-019.png" alt="Slide 19" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-20">
+          <summary>
+            <span>Slide 20 Details</span>
+            <a href="#slide-20" aria-label="Link to slide 20">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Ketana</li>
+                <li>CALCIUM</li>
+                <li>PRO+</li>
+                <li>SUPPLEMENT</li>
+                <li>Benefits:-</li>
+                <li>Increased Bone Density</li>
+                <li>NC MAYLEN</li>
+                <li>Development of strong bones</li>
+                <li>Ketana</li>
+                <li>Development of strong teeth</li>
+                <li>CALCIUMPRO+</li>
+                <li>Improves calciumabsorption</li>
+                <li>Shpplonnt</li>
+                <li>CALCIUM</li>
+                <li>ssal</li>
+                <li>MAGNESIUM</li>
+                <li>Muscle and nerves support</li>
+                <li>ZINC</li>
+                <li>VITAMIN D3</li>
+                <li>&amp;B12</li>
+                <li>Targted Ag Group:Adults</li>
+                <li>NUTRACEUTICAL</li>
+                <li>NOT FORMEDICHALUSE</li>
+                <li>Disclaimer: These Product are not intended to cure or diagnose any kind of diseases</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-020.png" alt="Slide 20" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-21">
+          <summary>
+            <span>Slide 21 Details</span>
+            <a href="#slide-21" aria-label="Link to slide 21">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>WOMEN</li>
+                <li>SUPPORT+</li>
+                <li>SUPPLEMENT</li>
+                <li>Benefits:</li>
+                <li>*Helps women manage</li>
+                <li>Menopausal symptoms</li>
+                <li>*Hormonal support</li>
+                <li>*Aims to reduce</li>
+                <li>perimenopausal symptoms</li>
+                <li>Ketana</li>
+                <li>*Helps manage irritability</li>
+                <li>WOMEN SUPPORT+</li>
+                <li>Supplement</li>
+                <li>&amp; mood swings</li>
+                <li>fssai</li>
+                <li>*HelpsinPremenstrual</li>
+                <li>Ne：1362199000</li>
+                <li>SoyIsoflavone</li>
+                <li>Chasteberry Extract</li>
+                <li>syndrome&amp;Fertilityissues</li>
+                <li>NUTRACEUTICAL</li>
+                <li>* Natural balance</li>
+                <li>NOTFOR MEDICINALUSE</li>
+                <li>TABLETS</li>
+                <li>and overall well-being</li>
+                <li>Disclaimer: These Product are not intended to cure or diagnose any kind of diseases</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-021.png" alt="Slide 21" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-22">
+          <summary>
+            <span>Slide 22 Details</span>
+            <a href="#slide-22" aria-label="Link to slide 22">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>MALE</li>
+                <li>SUPPORT+</li>
+                <li>SUPPLEMENT</li>
+                <li>Benefits:</li>
+                <li>CNUTRICARE</li>
+                <li>PromotesSexualHealth</li>
+                <li>Ketana</li>
+                <li>Supports libido in male</li>
+                <li>MALESUPPORT+</li>
+                <li>Supplonant</li>
+                <li>IntensifyMaleErectile</li>
+                <li>BoostTestosteronelevels</li>
+                <li>ssal</li>
+                <li>withania</li>
+                <li>HelpstobeStressfree</li>
+                <li>Somnifera</li>
+                <li>Fenugreek Seeds</li>
+                <li>L-Citrulline</li>
+                <li>Targeted Age Group: Adults</li>
+                <li>NUTRACEUTICAL</li>
+                <li>NOTFORMEDICINALUSE</li>
+                <li>TABLETS-</li>
+                <li>Disclaimer: These Product are not intended to cure or diagnose any kind of diseases</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-022.png" alt="Slide 22" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-23">
+          <summary>
+            <span>Slide 23 Details</span>
+            <a href="#slide-23" aria-label="Link to slide 23">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>OMEGA-3</li>
+                <li>FISH OIL</li>
+                <li>Supplement</li>
+                <li>BENEFITS:</li>
+                <li>KNWC Ketana</li>
+                <li>Heart health</li>
+                <li>Boostimmunesystem</li>
+                <li>EPA &amp; DHA</li>
+                <li>Ketana</li>
+                <li>Brainhealth</li>
+                <li>1000mg</li>
+                <li>Omega3</li>
+                <li>Joint Health</li>
+                <li>Fish Oil</li>
+                <li>Skin health</li>
+                <li>fssai</li>
+                <li>Eye health</li>
+                <li>1000mg</li>
+                <li>Support Blood pressure health</li>
+                <li>Hair health</li>
+                <li>DIETARYHEALTH/FOOD SUPPLEMENT</li>
+                <li>NOT FOR MEDICINAL USE.</li>
+                <li>Maintain healthy cholesterol</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-023.png" alt="Slide 23" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-24">
+          <summary>
+            <span>Slide 24 Details</span>
+            <a href="#slide-24" aria-label="Link to slide 24">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Health</li>
+                <li>Joint</li>
+                <li>Supplement</li>
+                <li>BENEFITS:</li>
+                <li>Joint Health</li>
+                <li>CKetana</li>
+                <li>Relax</li>
+                <li>Boost immune system</li>
+                <li>Ketana</li>
+                <li>Helps in improving Sexual Health</li>
+                <li>Joint Health</li>
+                <li>Helps in Joint Pain Relief</li>
+                <li>Anti-Arthritic Properties</li>
+                <li>Relief</li>
+                <li>fssai</li>
+                <li>Helps Reduce Cartilage</li>
+                <li>* Relax</li>
+                <li>*Relief</li>
+                <li>Degradation</li>
+                <li>*Activate</li>
+                <li>Helps in Osteoarthritis</li>
+                <li>NUTRACEUTICAL</li>
+                <li>NOTFORMEDICINALUSE</li>
+                <li>Activate</li>
+                <li>Helps Control Mood Swings</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-024.png" alt="Slide 24" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-25">
+          <summary>
+            <span>Slide 25 Details</span>
+            <a href="#slide-25" aria-label="Link to slide 25">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>LIVER</li>
+                <li>HEALTH</li>
+                <li>Benefits:</li>
+                <li>SUPPLEMENT</li>
+                <li>1)Protectsthe liverfromdamage</li>
+                <li>2)Supportsdetoxificationprocess</li>
+                <li>3) Acts as a powerful antioxidant</li>
+                <li>4) It may help improve insulin sensitivity</li>
+                <li>5) It helps in reducing cholesterol</li>
+                <li>6)promoting healthyweight loss</li>
+                <li>Ketana&#x27;</li>
+                <li>7)supportsimmunesystem</li>
+                <li>Liver Health</li>
+                <li>8) It helps in improving Liver</li>
+                <li>Enzyme levels</li>
+                <li>fssai</li>
+                <li>9)It may help in reducingthe</li>
+                <li>Accumalation of fat in theLiver</li>
+                <li>Health</li>
+                <li>Strength</li>
+                <li>10)It is a natural anti-inflammatory</li>
+                <li>*Detox</li>
+                <li>Targeted Age Grup:Adus</li>
+                <li>compound</li>
+                <li>NUTRACEUTICAL</li>
+                <li>NOT FOR MEDICINAL USE</li>
+                <li>11)It helps liver protecting</li>
+                <li>against oxidative stress</li>
+                <li>12) It may help improve insulin sensitivity</li>
+                <li>13)Ithaspositive effectsonskin and overall</li>
+                <li>well-being.</li>
+                <li>Disclaimer: These Product are not intended to cure or diagnose any kind of diseases</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-025.png" alt="Slide 25" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-26">
+          <summary>
+            <span>Slide 26 Details</span>
+            <a href="#slide-26" aria-label="Link to slide 26">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Children</li>
+                <li>Premium</li>
+                <li>Nutrition Drink Mix</li>
+                <li>Key Benefits:</li>
+                <li>Helps in Overall Growth of Children</li>
+                <li>Stabilize their energy</li>
+                <li>Start Children Out on the Right Track with</li>
+                <li>Ketana&quot;</li>
+                <li>Improves Memory</li>
+                <li>Premium Children Nutrition</li>
+                <li>PREMIUMCHILDREN</li>
+                <li>Improves Muscles</li>
+                <li>Jssai</li>
+                <li>Provides</li>
+                <li>Improves Bone Health</li>
+                <li>Essential 21 Vitamins &amp; Minerals</li>
+                <li>[200g]</li>
+                <li>Soy Protein Isolate &amp; Whey Protein</li>
+                <li>CIIORMEDIC</li>
+                <li>Recommended Usage:</li>
+                <li>Calcium</li>
+                <li>Simply stir or shake 2 spoons of Children Nutrition with</li>
+                <li>240ml of milk or water.</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-026.png" alt="Slide 26" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-27">
+          <summary>
+            <span>Slide 27 Details</span>
+            <a href="#slide-27" aria-label="Link to slide 27">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Premium</li>
+                <li>Hydrate</li>
+                <li>Drink Mix</li>
+                <li>Stay Hydrated</li>
+                <li>with Hydrate</li>
+                <li>Benefits:-</li>
+                <li>Enhancedphysical performance</li>
+                <li>Improvesbrainfunction</li>
+                <li>Betterdigestion</li>
+                <li>Temperatureregulation</li>
+                <li>Jointlubricantion</li>
+                <li>Waste removal</li>
+                <li>Improves mood</li>
+                <li>AC Ketana</li>
+                <li>Healthy skin</li>
+                <li>Ketana</li>
+                <li>Potential weight loss support</li>
+                <li>&quot;PREMIUMHYDRATE</li>
+                <li>DRINK MIX</li>
+                <li>100g</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-027.png" alt="Slide 27" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-28">
+          <summary>
+            <span>Slide 28 Details</span>
+            <a href="#slide-28" aria-label="Link to slide 28">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Mayeen?</li>
+                <li>Taylee?</li>
+                <li>Ketana</li>
+                <li>SKIN BOOSTER</li>
+                <li>BOOSTER</li>
+                <li>BOOSTER</li>
+                <li>SANNIGANTS</li>
+                <li>BIOTIN ANDANTI</li>
+                <li>fssai</li>
+                <li>fssai</li>
+                <li>Jssa</li>
+                <li>200g</li>
+                <li>Key Benefits:</li>
+                <li>*Collagen prevents the appearance of fine lines</li>
+                <li>*Collagen prevents the appearance of Wrinkles</li>
+                <li>Ketana</li>
+                <li>*It helps in increasing skin elasticity</li>
+                <li>*Helps in reducing joint pain</li>
+                <li>SKIN</li>
+                <li>BOOSTER</li>
+                <li>*Helps in improving skin hydration</li>
+                <li>*It may reduce the appearance of Grey Hair</li>
+                <li>*t helps the increasing Body hair&#x27;s</li>
+                <li>Directions for Use :</li>
+                <li>Mix one Spoon of Skin Booster with 200 ml of Normal or Cold water</li>
+                <li>Protein which results in Longer ,Thicker Hair</li>
+                <li>Recommended Usage :One serving per day</li>
+                <li>*Collagen Amino Acids Helps to Fade Hyperpigmentation</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-028.png" alt="Slide 28" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-29">
+          <summary>
+            <span>Slide 29 Details</span>
+            <a href="#slide-29" aria-label="Link to slide 29">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>100</li>
+                <li>ABOVE</li>
+                <li>VOLUMES</li>
+                <li>FREE</li>
+                <li>COURRIER</li>
+                <li>From 1 to 99vps,</li>
+                <li>CourrierCharges</li>
+                <li>OnlyRs.99/-</li>
+                <li>PremiumNutrition</li>
+                <li>PremiumNutrition</li>
+                <li>Products</li>
+                <li>Products</li>
+                <li>Note:</li>
+                <li>*Below 100vps,shipping charges are Rs.99/-Including GST</li>
+                <li>*Above 100vps,shipping charges FREE *Products will be dispatched from Warehouse from Monday to
+                  Saturday</li>
+                <li>*f the Orderis placed before12pm,it will be dispatched SameDay itself And if it is placed
+                  after12pm,then it will bedispatched Next Day</li>
+                <li>*Products will be delivered in 5 to 7 working days (Next Day will be Counted as First Day after
+                  dispatched from Warehouse)</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-029.png" alt="Slide 29" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-30">
+          <summary>
+            <span>Slide 30 Details</span>
+            <a href="#slide-30" aria-label="Link to slide 30">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Tura pun Drtans is tos Relily</li>
+                <li>Sales &amp; Marketing</li>
+                <li>Plan</li>
+                <li>Ht&#x27;s tive for</li>
+                <li>3a2</li>
+                <li>Beginning</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-030.png" alt="Slide 30" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-31">
+          <summary>
+            <span>Slide 31 Details</span>
+            <a href="#slide-31" aria-label="Link to slide 31">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Unique</li>
+                <li>Special</li>
+                <li>Customer</li>
+                <li>Attractive</li>
+                <li>Offer</li>
+                <li>Offer 6+1</li>
+                <li>Retail</li>
+                <li>Profit</li>
+                <li>WAYS</li>
+                <li>Blue</li>
+                <li>Diamond</li>
+                <li>Royalty</li>
+                <li>Active</li>
+                <li>OF INCOME</li>
+                <li>Bonus</li>
+                <li>Club</li>
+                <li>Infinite</li>
+                <li>Income</li>
+                <li>Bonus</li>
+                <li>BENEFITS</li>
+                <li>Wholesale</li>
+                <li>Income</li>
+                <li>Travel</li>
+                <li>Fund</li>
+                <li>Asia</li>
+                <li>International</li>
+                <li>National</li>
+                <li>Vacation</li>
+                <li>AMAZiNG</li>
+                <li>Vacation</li>
+                <li>Ketana</li>
+                <li>House Fund</li>
+                <li>Platinum</li>
+                <li>INCOME</li>
+                <li>Bonus</li>
+                <li>car</li>
+                <li>Achiever</li>
+                <li>STREAMS</li>
+                <li>Cash</li>
+                <li>Europe &amp;</li>
+                <li>Promotion</li>
+                <li>Maldives</li>
+                <li>Star</li>
+                <li>International</li>
+                <li>Bonus</li>
+                <li>Vacation</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-031.png" alt="Slide 31" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-32">
+          <summary>
+            <span>Slide 32 Details</span>
+            <a href="#slide-32" aria-label="Link to slide 32">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>ITS</li>
+                <li>Ketana</li>
+                <li>Tus gret Duso k b Raslly</li>
+                <li>YOU</li>
+                <li>ABOUT</li>
+                <li>FIRSTUSETHEPRODUCT</li>
+                <li>SHARETHERESULT &amp; EARNEXTRAINCOME</li>
+                <li>Free ID</li>
+                <li>* TOP LEADER WITH TOP INCOME</li>
+                <li>Registration</li>
+                <li>03RF</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-032.png" alt="Slide 32" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-33">
+          <summary>
+            <span>Slide 33 Details</span>
+            <a href="#slide-33" aria-label="Link to slide 33">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>REQUALIFICATION</li>
+                <li>ONEOFTHEBESTESTPARTOFKNWCKetanaNUTRICARE</li>
+                <li>BUSINESSPLANISNOREQUALICATIONREQUIRED</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-033.png" alt="Slide 33" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-34">
+          <summary>
+            <span>Slide 34 Details</span>
+            <a href="#slide-34" aria-label="Link to slide 34">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>TogatDusetsRly</li>
+                <li>UNIQUE</li>
+                <li>Attractive Offer</li>
+                <li>6+1</li>
+                <li>If the Consumerpurchases any 6 Similar products,</li>
+                <li>they will get ONE FREE Similar product along with it.</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-034.png" alt="Slide 34" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-35">
+          <summary>
+            <span>Slide 35 Details</span>
+            <a href="#slide-35" aria-label="Link to slide 35">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>BRANDPARTNER</li>
+                <li>MONTHLY</li>
+                <li>OFFER</li>
+                <li>Note:This offer may change between</li>
+                <li>100-200 vps every month</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-035.png" alt="Slide 35" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-36">
+          <summary>
+            <span>Slide 36 Details</span>
+            <a href="#slide-36" aria-label="Link to slide 36">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>BRANDPARTNER</li>
+                <li>GET 20% DISCOUNT*</li>
+                <li>HOWTOQUALIFY:-</li>
+                <li>ACHIEVE1to 99PERSONALLYPURCHASED</li>
+                <li>VOLUMEPOINTSGET20%DISCOUNT</li>
+                <li>BENEFITS :</li>
+                <li>Retail Income20%</li>
+                <li>OnTaxableamount*</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-036.png" alt="Slide 36" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-37">
+          <summary>
+            <span>Slide 37 Details</span>
+            <a href="#slide-37" aria-label="Link to slide 37">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>GLOBALSUCCESSBUILDER</li>
+                <li>GET 30% DISCOUNT*</li>
+                <li>HOWTOQUALIFY:-</li>
+                <li>ACHIEVE100TO301PERSONALLYPURCHASED</li>
+                <li>VOLUMEPOINTSGET3O%DISCOUNT</li>
+                <li>BENEFITS:</li>
+                <li>RetailIncome30%</li>
+                <li>WholesaleProfitOnEarnBase10%</li>
+                <li>OnTaxableamount*</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-037.png" alt="Slide 37" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-38">
+          <summary>
+            <span>Slide 38 Details</span>
+            <a href="#slide-38" aria-label="Link to slide 38">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>GLOBALSUPERVISOR</li>
+                <li>GET 50% DISCOUNT*</li>
+                <li>HOWTOQUALIFY:-</li>
+                <li>ACHIEVE3O1PERSONALLYPURCHASEDVOLUMEPOINTS</li>
+                <li>GET50%DISCOUNT</li>
+                <li>BENEFITS :-</li>
+                <li>RetailIncome50%</li>
+                <li>WholesaleProfitOnEarnbase30%&amp;20%</li>
+                <li>Royaltyclubincome-4levels</li>
+                <li>5%+5%+5%+2%0nvolumebase</li>
+                <li>OnTaxableamount*</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-038.png" alt="Slide 38" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-39">
+          <summary>
+            <span>Slide 39 Details</span>
+            <a href="#slide-39" aria-label="Link to slide 39">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>ROYALTY CLUBINCOME</li>
+                <li>HAS 4 LEVELS</li>
+                <li>（ONBUSINESSVOLUMES)</li>
+                <li>After Qualifying</li>
+                <li>GLOBAL</li>
+                <li>SUPERVISOR</li>
+                <li>--------5%</li>
+                <li>FIRST LEVEL</li>
+                <li>LEVEL</li>
+                <li>SECONDLEVEL------5%</li>
+                <li>THIRD LEVEL--------5%</li>
+                <li>TEAM ROYALTYCLUB INCOME</li>
+                <li>Note:Royaltyand Bonus income</li>
+                <li>FOURTHLEVEL---</li>
+                <li>distributedonVolumeBase</li>
+                <li>Commission eligibilty for Team Royalty</li>
+                <li>20PPV</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-039.png" alt="Slide 39" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-40">
+          <summary>
+            <span>Slide 40 Details</span>
+            <a href="#slide-40" aria-label="Link to slide 40">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>First</li>
+                <li>Ever</li>
+                <li>Time</li>
+                <li>Only 20i</li>
+                <li>PPV</li>
+                <li>Commission Eligibilty For Team Royalty</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-040.png" alt="Slide 40" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-41">
+          <summary>
+            <span>Slide 41 Details</span>
+            <a href="#slide-41" aria-label="Link to slide 41">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>GLOBALTEAM</li>
+                <li>QUALIFICATION:-</li>
+                <li>ACHIEVE1000PPVINONEMONTH</li>
+                <li>OR500PPVINFIRSTMONTH5O0PPVINSECONDMONTH</li>
+                <li>*Note:BothQualificationismandatoryto</li>
+                <li>becomeGLOBALTEAM</li>
+                <li>*Note:-AfterBecomingGlobalTeam,</li>
+                <li>insinglemonth1000vpsdoneThennext</li>
+                <li>monthhe/shebecomesFullyQualified</li>
+                <li>Global Team</li>
+                <li>AfterbecomingFullyQualified</li>
+                <li>CangoforAGTORGETTEAM</li>
+                <li>IfGTbecomes</li>
+                <li>FullyQualified,thenhecandirectlygofor</li>
+                <li>BENEFITS :-</li>
+                <li>AGT with 4000vps in First Level,AGT qualification</li>
+                <li>will remainedtill itgetscompletedandeven</li>
+                <li>Retail Income50%</li>
+                <li>if GET TEAM</li>
+                <li>WholesaleProfitOnEarnbase30%&amp;20%</li>
+                <li>volumesdonefor openingthenalso it isnon acceptablelf</li>
+                <li>Royaltyclubincome-4levels</li>
+                <li>GTbecomesFully Qualified,thenhe can directly go for</li>
+                <li>GETwith20000vps,thenhecangofor</li>
+                <li>5%+5%+5%+2%onvolumebase</li>
+                <li>GETTEAMQUALIFICATION</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-041.png" alt="Slide 41" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-42">
+          <summary>
+            <span>Slide 42 Details</span>
+            <a href="#slide-42" aria-label="Link to slide 42">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>ACTIVE GLOBAL TEAM</li>
+                <li>PROMOTIONQUALIFICATION:-</li>
+                <li>ACHIEVE1OOOOROYALTYGROUPVOLUMEPOINTSINFIRSTLEVEL</li>
+                <li>WITH4OOOR.G.V.PINFIRSTMONTHCOMPLUSORYAND</li>
+                <li>REMAINING6OOO R.G.V.PCARRYFORWARDINNEXTTWOCONSECUTIVE MONTHS</li>
+                <li>PLUS</li>
+                <li>ACHIEVE5OOPERSONALLYPURCHASEDVOLUMEPOINTSIN</li>
+                <li>THREECONSECUTIVE MONTHS</li>
+                <li>BENEFITS :-</li>
+                <li>RetailIncome50%</li>
+                <li>WholesaleProfitOnEarnbase30%&amp;20%</li>
+                <li>Royaltyclubincome-4levels</li>
+                <li>5%+5%+5%+2%onvolumebase</li>
+                <li>Note:BothQualificationismandatoryto</li>
+                <li>Rs. 25000/-</li>
+                <li>IFYOUQUALIFYTHISLEVEL,YOUWILL GET</li>
+                <li>become Active Global Team</li>
+                <li>ofKetana</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-042.png" alt="Slide 42" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-43">
+          <summary>
+            <span>Slide 43 Details</span>
+            <a href="#slide-43" aria-label="Link to slide 43">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Tas gatDras ix te Raslily</li>
+                <li>GLOBAL EXECUTIVE TEAM</li>
+                <li>PROMOTIONQUALIFICATION:-</li>
+                <li>ACHIEVE450OOROYALTYGROUPVOLUMEPOINTSINTHREELEVELS</li>
+                <li>WITH2OOOOR.G.V.PINFIRSTMONTHCOMPLUSORYAND</li>
+                <li>REMAINING25OOOR.G.V.PCARRYFORWARDINNEXTTWOCONSECUTIVEMONTHS</li>
+                <li>PLUS</li>
+                <li>ACHIEVE5OOPERSONALLYPURCHASEDVOLUMEPOINTSIN</li>
+                <li>THREECONSECUTIVEMONTHS</li>
+                <li>BENEFITS:-</li>
+                <li>RetailIncome50%</li>
+                <li>WholesaleProfitOnEarnbase30%&amp;20%</li>
+                <li>Royaltyclubincome-4 levels</li>
+                <li>5%+5%+5%+2%onvolumebase</li>
+                <li>ADDITIONALBENEFIT</li>
+                <li>FROM5thLEVELACTIVEINFINITEBONUS-2%</li>
+                <li>Note:BothQualificationismandatoryto</li>
+                <li>BONUSELIGILIBITY-5O0PPVORWBV</li>
+                <li>becomeGLOBALEXECUTIVETEAM</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-043.png" alt="Slide 43" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-44">
+          <summary>
+            <span>Slide 44 Details</span>
+            <a href="#slide-44" aria-label="Link to slide 44">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Tos gat Dreas ix te Raslily</li>
+                <li>GLOBAL MILLIONAIRE TEAM</li>
+                <li>PROMOTIONQUALIFICATION:-</li>
+                <li>ACHIEVE120OO0ROYALTYGROUPVOLUMEPOINTSINTHREELEVELS</li>
+                <li>WITH6OOOOR.G.V.PINFIRSTMONTHCOMPLUSORYAND</li>
+                <li>REMAINING6OOOOR.G.V.PCARRYFORWARDINNEXTTWOCONSECUTIVEMONTHS</li>
+                <li>PLUS</li>
+                <li>ACHIEVE5OOPERSONALLYPURCHASEDVOLUMEPOINTSIN</li>
+                <li>THREECONSECUTIVEMONTHS</li>
+                <li>BENEFITS :-</li>
+                <li>Retail Income50%</li>
+                <li>WholesaleProfitOnMrp.20%&amp;10%</li>
+                <li>Royalty clubincome-4levels</li>
+                <li>5%+5%+5%+2%</li>
+                <li>Note:BothQualificationismandatoryto</li>
+                <li>ADDITIONALBENEFIT</li>
+                <li>becomeGLOBALMILLIONAIRETEAM</li>
+                <li>FROM5thLEVELACTIVEINFINITEBONUS-4%</li>
+                <li>BONUSELIGILIBITY-500PPVORWBV</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-044.png" alt="Slide 44" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-45">
+          <summary>
+            <span>Slide 45 Details</span>
+            <a href="#slide-45" aria-label="Link to slide 45">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Tas gatDras ix te Raslily</li>
+                <li>GLOBALPRESIDENT TEAM</li>
+                <li>PROMOTION QUALIFICATION:-</li>
+                <li>ACHIEVE3OOOOOROYALTYGROUPVOLUMEPOINTSINTHREE LEVELS</li>
+                <li>WITH12OO00R.G.V.PINFIRSTMONTHCOMPLUSORYAND</li>
+                <li>REMAINING18OOOOR.G.V.PCARRYFORWARDINNEXTTWOCONSECUTIVEMONTHS</li>
+                <li>PLUS</li>
+                <li>ACHIEVE5OOPERSONALLYPURCHASEDVOLUMEPOINTSIN</li>
+                <li>THREECONSECUTIVEMONTHS</li>
+                <li>BENEFITS :-</li>
+                <li>RetailIncome50%</li>
+                <li>WholesaleProfitOnEarnbase30%&amp;20%</li>
+                <li>Royaltyclubincome-4levels</li>
+                <li>5%+5%+5%+2%onvolumebase</li>
+                <li>Note:BothQualificationismandatoryto</li>
+                <li>ADDITIONALBENEFIT</li>
+                <li>FROM5thLEVELACTIVEINFINITEBONUS-6%</li>
+                <li>becomeGlobalPresidentTeam</li>
+                <li>BONUSELIGILIBITY-5O0PPVORWBV</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-045.png" alt="Slide 45" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-46">
+          <summary>
+            <span>Slide 46 Details</span>
+            <a href="#slide-46" aria-label="Link to slide 46">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>ONEDIAMOND</li>
+                <li>PRESIDENTTEAM</li>
+                <li>IFYOURFIRSTLINEBECOMESPRESIDENTTEAMTHEN</li>
+                <li>YOUWILLGET1%FROMHISENTIRETEAM</li>
+                <li>i.efrom1stlevel&amp;aboveONVOLUMEBASE</li>
+                <li>BENEFITS:</li>
+                <li>RetailIncome50%</li>
+                <li>WholesaleProfitOnEarnbase30%&amp;20%</li>
+                <li>Royaltyclubincome-4levels</li>
+                <li>5%+5%+5%+2%onvolumebase</li>
+                <li>ADDITIONALBENEFIT</li>
+                <li>Note:youwill getthisBonustill yourfirst line</li>
+                <li>FROM5thLEVELACTIVEINFINITEBONUS-6%</li>
+                <li>PresidentTeam gets President Team inhisfirst line</li>
+                <li>From1stlevelonwards1%fromentireteam</li>
+                <li>BONUSELIGILIBITY-5OOPPVORWBV</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-046.png" alt="Slide 46" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-47">
+          <summary>
+            <span>Slide 47 Details</span>
+            <a href="#slide-47" aria-label="Link to slide 47">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>GLOBALBLUEDIAMOND</li>
+                <li>PROMOTIONQUALIFICATION:</li>
+                <li>5-GLOBALPRESIDENTTEAMQUALIFIERS</li>
+                <li>BENEFITS:-</li>
+                <li>Retail Income50%</li>
+                <li>WholesaleProfitOnEarnbase30%&amp;20%</li>
+                <li>Royaltyclubincome-4levels</li>
+                <li>5%+5%+5%+2%onvolumebase</li>
+                <li>ADDITIONALBENEFIT</li>
+                <li>FROM5thLEVELACTIVEINFINITE BONUS-6%+0.5%</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-047.png" alt="Slide 47" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-48">
+          <summary>
+            <span>Slide 48 Details</span>
+            <a href="#slide-48" aria-label="Link to slide 48">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Ketana PLATINUM</li>
+                <li>PROMOTIONQUALIFICATION:-</li>
+                <li>5-GLOBALBLUEDIAMONDQUALIFIERS</li>
+                <li>BENEFITS :-</li>
+                <li>RetailIncome50%</li>
+                <li>WholesaleProfitOnEarnbase30%&amp;20%</li>
+                <li>Royaltyclub income-4levels</li>
+                <li>5%+5%+5%+2%onvolumebase</li>
+                <li>ADDITIONALBENEFIT</li>
+                <li>FROM5thLEVELACTIVEINFINITEBONUS-6%+0.5%+0.5%</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-048.png" alt="Slide 48" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-49">
+          <summary>
+            <span>Slide 49 Details</span>
+            <a href="#slide-49" aria-label="Link to slide 49">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>turn your Dreams in to Reality</li>
+                <li>Tats gent Duzass ix ls Raalily</li>
+                <li>Ketana Platinum</li>
+                <li>Ketana</li>
+                <li>Qualification:5</li>
+                <li>Global PresidentTeam</li>
+                <li>Platinum</li>
+                <li>Bonus 0.5%</li>
+                <li>Pay</li>
+                <li>Plan</li>
+                <li>Global Blue</li>
+                <li>Global Blue Diamond</li>
+                <li>Qualification:5-GlobalPresidentTeam</li>
+                <li>Diamond</li>
+                <li>Bonus0.5%</li>
+                <li>One Diamond</li>
+                <li>IFYOURFIRSTLINEBECOMESPRESIDENTTEAMTHEN</li>
+                <li>GlobalSupervisor&amp;Above</li>
+                <li>YOUWILLGET1%FROMHISENTIRETEAM</li>
+                <li>President Team</li>
+                <li>i.efrom1stlevel&amp;aboveONVOLUMEBASE</li>
+                <li>Royalty Club Income Eligible ONLYOn 20 PPV</li>
+                <li>GETTeam&amp;AboveLevels</li>
+                <li>GLOBALPRESIDENTTEAMPROMOTIONQUALIFICATION:</li>
+                <li>ACHIEVE 30D00ROYALTY GROUPVOLUME POINTS IN THREE LEVELS</li>
+                <li>Global President</li>
+                <li>WITH120000R.G.V.PINFIRSTMONTHCOMPLUSORYAND</li>
+                <li>BonusEligibilityfrom500 ppv orwbv</li>
+                <li>REMAINING180000R.G.V.PCARRYFORWARDINNEXTTWOCONSECUTIVEMONTHS</li>
+                <li>Team</li>
+                <li>ACHIEVE 500 PERSONALLYPURCHASEDVOLUMEPOINTS IN</li>
+                <li>THREECONSECUTIVE MONTHS</li>
+                <li>UNIQUE AttractiveOffer 6+1</li>
+                <li>GLOBALMILLIONAIRETEAMPROMOTIONQUALIFICATION:-</li>
+                <li>GLOBAL</li>
+                <li>ACHIEVE12000 ROYALTYGROUPVOLUMEPOINTS IN THREE LEVELS</li>
+                <li>If the Consumer purchases any 6 Similar products,</li>
+                <li>WITHOOODR.G.V.PINFIRSTMONTHCOMPLUSORYAND</li>
+                <li>MILLIONAIRE</li>
+                <li>they will get ONE FREE Similar product along with it.</li>
+                <li>REMAININGGOOOOR.G.V.PCARRYFORWARDINNEXTTWOCONSECUTIVEMONTHS</li>
+                <li>TEAM</li>
+                <li>THREE CONSECUTIVE MONTHS</li>
+                <li>GLOBALEXECUTIVETEAMPROMOTIONQUALIFICATION:</li>
+                <li>GLOBAL</li>
+                <li>ACHIEVE</li>
+                <li>45000ROYALTYGROUPVOLUMEPOINTSINTHREELEVELS</li>
+                <li>WITH20000R.G.V.PINFIRSTMONTHCOMPLUSORYAND</li>
+                <li>EXECUTIVE</li>
+                <li>REMAINING25000 R.G.V.PCARRYFORWARD INNEXTTWOCONSECUTIVEMONTHS</li>
+                <li>PLUS</li>
+                <li>TEAM</li>
+                <li>ACHIEVESOOPERSONALLYPURCHASEDVOLUMEPOINTSIN</li>
+                <li>THREECONSECUTIVEMONTHS</li>
+                <li>ACTIVEGLOBALTEAM PROMOTIONQUALIFICATION-</li>
+                <li>ACHIEVE10000ROYALTYGROUPVOLUMEPOINTSINFIRSTLEVELS</li>
+                <li>Active Global</li>
+                <li>REMAININGGOODR.G.V.PCARRYFORWARDINNEXTTWOCONSECUTIVEMONTHS</li>
+                <li>Team</li>
+                <li>ACHIEVE500PERSONALLYPURCHASEDVOLUMEPOINTSIN</li>
+                <li>THREECONSECUTIVEMONTHS</li>
+                <li>Global</li>
+                <li>GLOBALTEAMTWOWAYSTOQUALIFY:</li>
+                <li>ACHIEVE100OPERSONALLYPURCHASEDVOLUMEPOINTS</li>
+                <li>Team</li>
+                <li>WITH500PPVINFIRSTMONTHAND500PPVIN TWOCONSECUTIVEMONTHS</li>
+                <li>Global SupervisorQualification:301Ppv in1monthor1year</li>
+                <li>Global</li>
+                <li>Discount:50%WholesaleIncomeOnEarnBase:30%,20%&amp;10%</li>
+                <li>Supervisor</li>
+                <li>Royaltyin5levels5%+5%+5%+2%OnBusinessVolume</li>
+                <li>Global Success</li>
+                <li>Builder</li>
+                <li>Brand</li>
+                <li>Free ID-BrandPartner 1to99PpvDiscount20%</li>
+                <li>Partner</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-049.png" alt="Slide 49" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-50">
+          <summary>
+            <span>Slide 50 Details</span>
+            <a href="#slide-50" aria-label="Link to slide 50">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>KNWCKetana</li>
+                <li>TOTAL REVENUE</li>
+                <li>SHARE</li>
+                <li>76%</li>
+                <li>Total Payout Ratio</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-050.png" alt="Slide 50" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-51">
+          <summary>
+            <span>Slide 51 Details</span>
+            <a href="#slide-51" aria-label="Link to slide 51">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Your Hard Work</li>
+                <li>must be</li>
+                <li>ReWarded</li>
+                <li>LIFESTYLE</li>
+                <li>with a</li>
+                <li>Great Lifestyle</li>
+                <li>REWARDS</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-051.png" alt="Slide 51" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-52">
+          <summary>
+            <span>Slide 52 Details</span>
+            <a href="#slide-52" aria-label="Link to slide 52">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>National Vacation</li>
+                <li>Ketana</li>
+                <li>Tna n Duss ista Rahily</li>
+                <li>LIFESTYLE</li>
+                <li>REWARDS</li>
+                <li>Copyrightoww.goudar.co</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-052.png" alt="Slide 52" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-53">
+          <summary>
+            <span>Slide 53 Details</span>
+            <a href="#slide-53" aria-label="Link to slide 53">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>AsiaInternational</li>
+                <li>Ketana</li>
+                <li>Tnn Duss ista Rahiy</li>
+                <li>Vacation</li>
+                <li>LIFESTYLE</li>
+                <li>REWARDS</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-053.png" alt="Slide 53" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-54">
+          <summary>
+            <span>Slide 54 Details</span>
+            <a href="#slide-54" aria-label="Link to slide 54">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Travel Fund</li>
+                <li>Teta gen Duoo isba Rasliy</li>
+                <li>Worth 1,20,000</li>
+                <li>Rs.</li>
+                <li>Your Hard Work</li>
+                <li>must be</li>
+                <li>ReWarded</li>
+                <li>with a</li>
+                <li>Great Lifestyle</li>
+                <li>QualificationopenforallfullyqualifiedGET</li>
+                <li>Make 5GETs in your first lineToAchieve this Reward</li>
+                <li>TRAVEL</li>
+                <li>NOE : 十here is NO 十IME LIMI十</li>
+                <li>FUND</li>
+                <li>to achieve any reward &amp;</li>
+                <li>all Reward Points are accumulative</li>
+                <li>*Note: Lifestyle reward for the given qualification will be rewarded only if</li>
+                <li>theQualifierisinthesamepositionofhisdownlines</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-054.png" alt="Slide 54" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-55">
+          <summary>
+            <span>Slide 55 Details</span>
+            <a href="#slide-55" aria-label="Link to slide 55">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>International Vacation</li>
+                <li>Ketana</li>
+                <li>MC!</li>
+                <li>with Family</li>
+                <li>Tus gat Duseicbs Relily</li>
+                <li>Fly</li>
+                <li>Europe &amp; Maldives</li>
+                <li>Your Hard Work</li>
+                <li>must be</li>
+                <li>RewWarded</li>
+                <li>with a</li>
+                <li>Great Lifestyle</li>
+                <li>*Note: Lifestyle reward for the given qualification will be rewarded only if</li>
+                <li>theQualifieris inthe samepositionofhisdownlines</li>
+                <li>Qualificationopenforall fullyqualified GlobalMillionaireTeam</li>
+                <li>Make5Global MillionaireTeam in yourfirst lineToAchievethisReward</li>
+                <li>NOE : 十here is NO 十IME LIMI十</li>
+                <li>to achieve any reWard &amp;</li>
+                <li>all Reward Points are accumulative</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-055.png" alt="Slide 55" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-56">
+          <summary>
+            <span>Slide 56 Details</span>
+            <a href="#slide-56" aria-label="Link to slide 56">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Cash Promotion</li>
+                <li>Tns pet Druao ic tbs Relily</li>
+                <li>Worth 5,00,000</li>
+                <li>Rs.</li>
+                <li>Your Hard work</li>
+                <li>must be</li>
+                <li>ReWarded</li>
+                <li>with a</li>
+                <li>Great Lifestyle</li>
+                <li>Qualificationopenfor allfullyqualifiedGlobal President Team</li>
+                <li>Make 5 Global President Teams in your first line To Achieve this Reward</li>
+                <li>NOE : 十here is NO 十IME LIMI十</li>
+                <li>to achieve any reward &amp;</li>
+                <li>*Note: Lifestyle reward for the given qualification will be rewarded only if</li>
+                <li>all Reward Points are accumulative</li>
+                <li>theQualifieris inthesamepositionofhisdownlines</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-056.png" alt="Slide 56" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-57">
+          <summary>
+            <span>Slide 57 Details</span>
+            <a href="#slide-57" aria-label="Link to slide 57">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>BMW / Mercedes / Jagdur</li>
+                <li>TatsgetDueas icbaRaelily</li>
+                <li>CAR for Achievers</li>
+                <li>Your Hard work</li>
+                <li>must be</li>
+                <li>Rewarded</li>
+                <li>with a</li>
+                <li>M.SX7556</li>
+                <li>Great Lifestyle</li>
+                <li>SH882571</li>
+                <li>QualificationopenforallfullyqualifiedGlobalBlueDiamond</li>
+                <li>NO十E :here is NO 十IME LIMI十</li>
+                <li>to achieve any reward &amp;</li>
+                <li>all Reward Points are accumulative</li>
+                <li>*Note: Lifestyle reward for the given qualification will be rewarded only if</li>
+                <li>the Qualifier is in the same position of his downlines</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-057.png" alt="Slide 57" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-58">
+          <summary>
+            <span>Slide 58 Details</span>
+            <a href="#slide-58" aria-label="Link to slide 58">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Fund</li>
+                <li>House</li>
+                <li>Ketana</li>
+                <li>Tr gtot Dus ikta Reelily</li>
+                <li>80 laKhs to 1 Crore</li>
+                <li>for Achievers</li>
+                <li>Your Hard Work</li>
+                <li>must be</li>
+                <li>ReWarded</li>
+                <li>with a</li>
+                <li>Great Lifestyle</li>
+                <li>Qualificationopenforall fullyqualified KetanaPlatinum</li>
+                <li>NO十E : 十here is NO 十IME LIMI十</li>
+                <li>to achieve any reWard &amp;</li>
+                <li>*Note: Lifestyle reward for the given qualification will be rewarded only if</li>
+                <li>all Reward Points are accumulative</li>
+                <li>the Qualifier is in the same position of his downlines</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-058.png" alt="Slide 58" /></div>
+          </div>
+        </details>
+
+
+        <details class="detail" id="slide-59">
+          <summary>
+            <span>Slide 59 Details</span>
+            <a href="#slide-59" aria-label="Link to slide 59">#</a>
+          </summary>
+          <div class="detail-body">
+            <div class="detail-text">
+              <ul>
+                <li>Ketana</li>
+                <li>Turu your Dreans in te Reality</li>
+                <li>into Reality</li>
+                <li>turn your</li>
+                <li>Dreams</li>
+                <li>Thank</li>
+                <li>yu!</li>
+              </ul>
+            </div>
+            <div class="detail-img"><img loading="lazy" src="assets/pages/page-059.png" alt="Slide 59" /></div>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <footer>
+      Ketana Nutrition Wellness Center | Developed by Coded Digital Solutions
+    </footer>
+  </div>
+
+  <a class="wa-float" id="waFloat" href="https://wa.me/916309369675" target="_blank" rel="noopener"
+    aria-label="Chat on WhatsApp" title="WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path
+        d="M19.11 17.38c-.29-.15-1.72-.85-1.99-.95-.27-.1-.46-.15-.66.15-.2.29-.76.95-.94 1.14-.17.2-.35.22-.64.08-.29-.15-1.24-.45-2.36-1.44-.87-.77-1.46-1.71-1.63-2-.17-.29-.02-.45.13-.6.13-.13.29-.35.44-.52.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.08-.15-.66-1.59-.91-2.17-.24-.58-.48-.5-.66-.51h-.56c-.2 0-.52.08-.79.37-.27.29-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.09 3.19 5.06 4.48.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.72-.7 1.96-1.37.24-.67.24-1.24.17-1.37-.07-.12-.27-.2-.56-.35z" />
+      <path
+        d="M16.02 3.2C8.95 3.2 3.2 8.88 3.2 15.9c0 2.46.7 4.84 2.03 6.9L3 29l6.36-2.1c1.96 1.07 4.17 1.63 6.47 1.63h.01c7.07 0 12.82-5.68 12.82-12.7 0-3.41-1.34-6.61-3.78-9.01-2.43-2.4-5.67-3.62-8.86-3.62zm0 22.98h-.01c-2.09 0-4.13-.56-5.9-1.62l-.42-.25-3.77 1.24 1.24-3.67-.27-.43a10.47 10.47 0 0 1-1.62-5.55c0-5.8 4.77-10.53 10.63-10.53 2.82 0 5.47 1.09 7.45 3.06 1.98 1.97 3.08 4.59 3.08 7.38-.01 5.8-4.78 10.53-10.41 10.53z" />
+    </svg>
+  </a>
+
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="product-modal-card" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+      <div class="product-modal-head">
+        <h3 class="product-modal-title" id="productModalTitle">Complete Details</h3>
+        <button type="button" class="product-modal-close" id="productModalClose">Close</button>
+      </div>
+      <div class="product-modal-body">
+        <div class="product-modal-media">
+          <img id="productModalImage" src="" alt="Product preview">
+        </div>
+        <div>
+          <ul class="product-modal-points" id="productModalPoints"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Replace with your WhatsApp number in international format without +
+    // Example for India: 919876543210
+    const WA_NUMBER = "916309369675";
+
+    function normalizePhone(value) {
+      // Keep digits and leading + only (WhatsApp message only; does not validate).
+      const s = String(value || "").trim();
+      const plus = s.startsWith("+") ? "+" : "";
+      const digits = s.replace(/\D/g, "");
+      return plus + digits;
+    }
+
+    function buildLeadMessage(data) {
+      const phone = normalizePhone(data.phone);
+      return [
+        "New Lead From Website",
+        "",
+        `Name: ${data.name}`,
+        `Phone: ${phone || "N/A"}`,
+        `City: ${data.city}`,
+        `Interested In: ${data.interest}`,
+        `Message: ${data.message || "N/A"}`,
+      ].join("\n");
+    }
+
+    function openWhatsApp(message) {
+      const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank", "noopener");
+    }
+
+    const leadForm = document.getElementById("leadForm");
+    leadForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const formData = new FormData(leadForm);
+      const data = Object.fromEntries(formData.entries());
+      openWhatsApp(buildLeadMessage(data));
+    });
+
+    const waFloat = document.getElementById("waFloat");
+    const waGreeting = "Hello, I want details about products and the business opportunity.";
+    waFloat.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(waGreeting)}`;
+
+    const productModal = document.getElementById("productModal");
+    const productModalTitle = document.getElementById("productModalTitle");
+    const productModalImage = document.getElementById("productModalImage");
+    const productModalPoints = document.getElementById("productModalPoints");
+    const productModalClose = document.getElementById("productModalClose");
+
+    function closeProductModal() {
+      productModal.classList.remove("open");
+      productModal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    function openProductModal({ title, imageSrc, points }) {
+      productModalTitle.textContent = `${title} - Complete Details`;
+      productModalImage.src = imageSrc;
+      productModalImage.alt = title;
+      productModalPoints.innerHTML = "";
+
+      if (!points || points.length === 0) {
+        const li = document.createElement("li");
+        li.textContent = "Details are currently unavailable for this product.";
+        productModalPoints.appendChild(li);
+      } else {
+        points.forEach((value) => {
+          const li = document.createElement("li");
+          li.textContent = value;
+          productModalPoints.appendChild(li);
+        });
+      }
+
+      productModal.classList.add("open");
+      productModal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+
+    productModalClose.addEventListener("click", closeProductModal);
+    productModal.addEventListener("click", (e) => {
+      if (e.target === productModal) closeProductModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && productModal.classList.contains("open")) closeProductModal();
+    });
+
+    // Keep product cards clean; show complete details in popup only on demand.
+    const productCards = document.querySelectorAll(".product-card");
+    productCards.forEach((card) => {
+      const link = card.querySelector(".product-link");
+      const img = card.querySelector("img");
+      const titleEl = card.querySelector(".product-title");
+      if (!link) return;
+
+      const targetSelector = link.getAttribute("href");
+      if (!targetSelector) return;
+
+      const textItems = document.querySelectorAll(`${targetSelector} .detail-text li`);
+      const points = [];
+      textItems.forEach((item) => {
+        const value = item.textContent ? item.textContent.trim() : "";
+        if (value) points.push(value);
+      });
+
+      link.addEventListener("click", (e) => {
+        e.preventDefault();
+        openProductModal({
+          title: titleEl ? titleEl.textContent.trim() : "Product",
+          imageSrc: img && img.src ? img.src : "",
+          points,
+        });
+      });
+    });
+
+  </script>
+
+  <script>
+    (function () {
+      const menuToggle = document.getElementById('menuToggle');
+      const menu = document.querySelector('.menu');
+      const menuLinks = document.querySelectorAll('.menu a');
+
+      console.log('Menu Toggle Script Loaded');
+
+      if (menuToggle && menu) {
+        menuToggle.addEventListener('click', (e) => {
+          e.stopPropagation();
+          console.log('Toggle clicked');
+          menu.classList.toggle('is-active');
+        });
+
+        menuLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            menu.classList.remove('is-active');
+          });
+        });
+
+        // Close menu if clicking outside
+        document.addEventListener('click', (e) => {
+          if (!menu.contains(e.target) && !menuToggle.contains(e.target)) {
+            menu.classList.remove('is-active');
+          }
+        });
+      }
+    })();
+  </script>
+
+</body>
+
+</html>

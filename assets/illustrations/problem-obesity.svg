@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Rising obesity risk illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff1e8"/>
+      <stop offset="1" stop-color="#e9fbf3"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#f4b942"/>
+      <stop offset="1" stop-color="#0a8f5a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" rx="40" fill="url(#bg)"/>
+  <circle cx="260" cy="150" r="140" fill="#f4b942" opacity=".16"/>
+  <circle cx="980" cy="420" r="180" fill="#0a8f5a" opacity=".10"/>
+
+  <g>
+    <rect x="310" y="190" width="580" height="330" rx="34" fill="#ffffff" stroke="#d5e5de" stroke-width="6"/>
+    <path d="M360 420c70-90 140-128 210-114 66 14 122 80 170 198" fill="none" stroke="#0b2430" stroke-width="14" stroke-linecap="round" opacity=".2"/>
+    <circle cx="600" cy="350" r="150" fill="#f2f7f5" stroke="#d5e5de" stroke-width="6"/>
+    <path d="M600 350l95-55" stroke="url(#accent)" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="600" cy="350" r="12" fill="#0b2430"/>
+    <path d="M450 350a150 150 0 0 1 300 0" fill="none" stroke="#0b2430" stroke-width="12" stroke-linecap="round" opacity=".35"/>
+    <text x="600" y="260" text-anchor="middle" font-family="Outfit, Segoe UI, sans-serif" font-size="32" font-weight="800" fill="#08393f">RISK</text>
+  </g>
+
+  <text x="70" y="115" font-family="Outfit, Segoe UI, sans-serif" font-size="54" font-weight="800" fill="#08393f">Rising Obesity Risk</text>
+  <text x="70" y="168" font-family="Outfit, Segoe UI, sans-serif" font-size="28" font-weight="500" fill="#4b665b">Small habits compound over time</text>
+</svg>

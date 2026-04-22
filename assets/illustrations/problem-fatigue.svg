@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Fatigue and low energy illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e7f1ff"/>
+      <stop offset="1" stop-color="#ecfbf3"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#0f7fbe"/>
+      <stop offset="1" stop-color="#0a8f5a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" rx="40" fill="url(#bg)"/>
+  <circle cx="250" cy="150" r="130" fill="#0f7fbe" opacity=".14"/>
+  <circle cx="980" cy="430" r="170" fill="#0a8f5a" opacity=".10"/>
+
+  <g>
+    <rect x="210" y="260" width="620" height="150" rx="26" fill="#ffffff" stroke="#d5e5de" stroke-width="6"/>
+    <rect x="832" y="300" width="70" height="70" rx="14" fill="#ffffff" stroke="#d5e5de" stroke-width="6"/>
+    <rect x="240" y="290" width="540" height="90" rx="18" fill="#f2f7f5" stroke="#d5e5de" stroke-width="6"/>
+    <rect x="240" y="290" width="170" height="90" rx="18" fill="url(#accent)"/>
+    <path d="M540 150l-60 110h86l-48 120 160-170h-96l60-160z" fill="#0b2430" opacity=".13"/>
+    <path d="M560 160l-52 95h74l-42 104 140-147h-84l52-140z" fill="#0b2430"/>
+  </g>
+
+  <text x="70" y="115" font-family="Outfit, Segoe UI, sans-serif" font-size="54" font-weight="800" fill="#08393f">Fatigue &amp; Low Energy</text>
+  <text x="70" y="168" font-family="Outfit, Segoe UI, sans-serif" font-size="28" font-weight="500" fill="#4b665b">When your battery feels stuck on low</text>
+</svg>
